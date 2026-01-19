@@ -9,7 +9,6 @@ const texts = [
 const msgEl = document.getElementById("message");
 let index = 0;
 
-// Start showing text AFTER rocket finishes (4 seconds)
 setTimeout(() => {
   msgEl.style.opacity = 1;
   msgEl.textContent = texts[index];
@@ -22,7 +21,7 @@ setTimeout(() => {
       msgEl.textContent = texts[index];
       msgEl.style.opacity = 1;
     }, 400); // small fade gap
-  }, 6000); // 6 seconds per text
+  }, 2000); // 6 seconds per text
 }, 4000);
 
 const canvas = document.getElementById("fireworks");
@@ -100,3 +99,4 @@ window.addEventListener("click", (e) => {
 });
 
 animate();
+
